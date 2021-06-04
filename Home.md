@@ -12,6 +12,6 @@
 <img src="https://github.com/YuraBD/discrete_project/blob/main/images/solved_maze.jpg" />   
 
 Вигляд покрокового вирішення алгоритму:  
-<img src="https://github.com/YuraBD/discrete_project/blob/main/images/solved_maze.jpg" />
+<img src="https://github.com/YuraBD/discrete_project/blob/main/images/step-by-step.jpg" />
 
 
