@@ -1,6 +1,7 @@
 # Welcome to the discrete_project wiki!
 
 ## Table of Contents
+* [1) Sudoku solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#sudoku-solver-using-backtracking)     
 * [2) Maze solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#maze-solver-using-backtracking)     
 * [3) Crossword solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#crossword-solver) 
 ## Sudoku solver using backtracking
