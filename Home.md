@@ -9,7 +9,7 @@
 <img src="https://github.com/YuraBD/discrete_project/blob/main/images/menu.png" />  
 
 Вигляд вирішеного лабіринту:  
-<img src="https://github.com/YuraBD/discrete_project/blob/main/images/solved_maze.png" />   
+<img src="https://github.com/YuraBD/discrete_project/blob/main/images/solved.png" />   
 
 Вигляд покрокового вирішення алгоритму:  
 <img src="https://github.com/YuraBD/discrete_project/blob/main/images/step-by-step.png" />
