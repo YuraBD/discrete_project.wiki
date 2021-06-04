@@ -8,6 +8,10 @@
 Вигляд меню:  
 <img src="https://github.com/YuraBD/discrete_project/blob/main/images/menu.jpg" />  
 
-Вигляд покрокового вирішення лабіринту:  
-<img src="https://github.com/YuraBD/discrete_project/blob/main/images/menu.jpg" /> 
+Вигляд вирішеного лабіринту:  
+<img src="https://github.com/YuraBD/discrete_project/blob/main/images/solved_maze.jpg" />   
+
+Вигляд покрокового вирішення алгоритму:  
+<img src="https://github.com/YuraBD/discrete_project/blob/main/images/solved_maze.jpg" />
+
 
