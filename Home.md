@@ -1,4 +1,4 @@
-Welcome to the discrete_project wiki!
+#Welcome to the discrete_project wiki!
 
 ## Table of Contents
 * [2](https://github.com/YuraBD/discrete_project/wiki#2)    
