@@ -1,7 +1,7 @@
 Welcome to the discrete_project wiki!
 
 ## Table of Contents
-* [2](https://github.com/YuraBD/TD_game/wiki/1.-%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D1%94-%D0%B7%D0%B0%D0%B2%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F-N1#14)    
+* [2](https://github.com/YuraBD/discrete_project/wiki#2)    
 ## 2
 #### Визначити та описати проблему, вирішенню якої буде присвячено групове домашнє завдання.  
 TD game 
