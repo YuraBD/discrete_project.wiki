@@ -3,9 +3,10 @@
 ## Table of Contents
 * [1) Sudoku solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#sudoku-solver-using-backtracking)     
 * [2) Maze solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#maze-solver-using-backtracking)     
-* [3) Crossword solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#crossword-solver) 
+* [3) Crossword solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#crossword-solver)
+
 ## Sudoku solver using backtracking
-    Вирішення головоломки ‘‘Судоку’’ розміром 9х9 складається з модуля sudoku.py і текстового файлу sudoku.txt.
+Вирішення головоломки ‘‘Судоку’’ розміром 9х9 складається з модуля sudoku.py і текстового файлу sudoku.txt.
     В файлі sudoku.txt міститься початковий стан судоку - 9 рядків, які складаються з 9 елементів. Пуста позиція позначається як 0.
     Судоку вирішується за допомогою методі бектрекінгу.
     В модулі sudoku.py знаходяться класи і методи, які необхідні для вирішення головоломки і виведення цього рішення на екран користувача. 
