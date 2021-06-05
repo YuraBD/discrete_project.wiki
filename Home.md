@@ -4,6 +4,8 @@
 * [1) Sudoku solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#sudoku-solver-using-backtracking)     
 * [2) Maze solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#maze-solver-using-backtracking)     
 * [3) Crossword solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#crossword-solver)
+* [4) Cryparithetic puzzle solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#cryparithetic-puzzle-using-backtracking)
+
 
 ## Sudoku solver using backtracking
 Вирішення головоломки ‘‘Судоку’’ розміром 9х9 складається з модуля sudoku.py і текстового файлу sudoku.txt.
@@ -57,3 +59,6 @@
 > * unplace_v(matrix, b, i, j) – допоміжна функція, яка видаляє слово з матриці вертикально, починаючи з координат i, j
 
 Вартує сказати про додаткову функцію show_matrix(lst) в цьому модулі, яка реалізує візуальне представлення роботи кросворду.
+
+## Cryparithetic puzzle solver using backtracking
+Розв'язок рівняння з 3 слів
