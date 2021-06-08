@@ -5,6 +5,7 @@
 * [2) Maze solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#maze-solver-using-backtracking)     
 * [3) Crossword solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#crossword-solver)
 * [4) Cryparithetic puzzle solver using backtracking   ](https://github.com/YuraBD/discrete_project/wiki#cryparithetic-puzzle-solver-using-backtracking)
+* [5) Coloring graph   ](https://github.com/YuraBD/discrete_project/wiki#coloring-graph)
 
 
 ## Sudoku solver using backtracking
@@ -88,4 +89,5 @@ solver.py:
 * isSafe - функція, що приймає номер вершини у списку, список вже присвоїних вершинам кольорів та колір який може бути присвоєний цій вершині. ВОна перевіряє чи бажаний колір не суперечить умові, проходячись по всіх вершинах з якими має ребро подана у функцію вершина. Якщо все добре вертає True якщо ні False.
 * graphColourUtil - функція, що містить основний алгоритм. Вона також отримує список кольорів, що присвоєні вершинам, номер веншини з якої починати розфарбовування та максимальна у кількість кольорів. Проходячись по списку кольорів, за допомогою функції isSafe перевіряємо чи підходить колір вершині, якщо ні, то беремо інший колір, а якщо так, то за допомогою рекурсивного виклику функції graphColourUtil перевіряємо наступну вершину в списку. Так, якщо знайдено таке розфарбування графа функція поверне True, якщо ні то не поверне нічого.
 * graphColouring - функція, що запускає алгоритм. Вона приймає максимальне число кольорів, що може містити граф(кількість вершин), та запускає рекурсивну функцію graphColourUtil із пустим списком та нульовою вершиною. Якщо та вертає True, то наша функція поверне правильне розфарбування, якщо ні то None.
+
 Далі у модулі main.py імпортується клас Graph та завдяки описаним вище функціям отримується список з кольорів і за допомогою "PyGame" малюється і розфарбовується граф та виводиться кількість кольорів.
